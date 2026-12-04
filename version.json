@@ -1,9 +1,9 @@
 {
   "product": "FOX-GYM",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "mandatory": false,
   "releaseDate": "2026-12-04",
   "pageUrl": "https://seka74.github.io/fox-gym/",
-  "downloadUrl": "https://github.com/Seka74/fox-gym/releases/download/v1.6.0/FOX_Gym_Setup_v1.6.0.exe",
-  "notes": "تحديث FOX Live v3 فائق السرعة (FIFO Queue): تنفيذ فوري في 1.8 ثانية بدون ضياع أي أمر حتى مع الضغط + إضافة موردين من الموبايل + توحيد الرقم السري + استقرار كامل للتراخيص مدى الحياة!"
+  "downloadUrl": "https://github.com/Seka74/fox-gym/releases/download/v1.7.0/FOX_Gym_Setup_v1.7.0.exe",
+  "notes": "تحديث استقرار وأداء FOX Live v3 تحت الضغط: IPv4-first DNS لمنع أي تأخير في الاتصال + Timeout صارم + تحديث تلقائي فوري لشاشة الكمبيوتر مع إشعار أخضر لحظي عند تنفيذ أي أمر من الموبايل!"
 }
