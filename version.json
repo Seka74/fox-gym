@@ -1,7 +1,9 @@
 {
   "product": "FOX-GYM",
-  "version": "1.4.0",
-  "downloadUrl": "https://github.com/Seka74/fox-gym/releases/download/v1.4.0/FOX_Gym_Setup_v1.4.0.exe",
-  "notes": "تحديث v1.4.0: سرعة فورية (Single-Call Bootstrap) + نوافذ منبثقة احترافية في منتصف الشاشة لكل الإضافات والتعديلات + أزرار تعديل وحذف كاملة للأعضاء والباقات والكباتن والبار!",
-  "updatedAt": "2026-12-04T14:53:35.094Z"
+  "version": "1.5.0",
+  "mandatory": false,
+  "releaseDate": "2026-12-04",
+  "pageUrl": "https://seka74.github.io/fox-gym/",
+  "downloadUrl": "https://github.com/Seka74/fox-gym/releases/download/v1.5.0/FOX_Gym_Setup_v1.5.0.exe",
+  "notes": "تحديث استقرار جذري للتراخيص: تثبيت بصمة الجهاز للأبد (Zero-Drift MachineGuid) بحيث لا يتغير كود الجهاز ولا يفصل التفعيل الدائم أبداً مع أي تحديث أو واي فاي أو فلاشة USB + استرجاع تلقائي للتراخيص!"
 }
